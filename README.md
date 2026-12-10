@@ -142,7 +142,7 @@ Although the standard workflow can be run without any R dependencies, BESCA can 
 
 #### Conda installation
 
-If you used a conda enviroment it is possible to install most needed dependencies using Conda too. 
+If you used a conda environment it is possible to install most needed dependencies using Conda too. 
 
 With an activated environment using:
 
